@@ -1,0 +1,28 @@
+:root { --night: #0a1238; --panel: #111d52; --line: #2c4490; --text: #e8edff; --soft: #b4c0ea; --gold: #ffd24a; }
+* { box-sizing: border-box; }
+html { background: var(--night); color: var(--text); font: 17px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; -webkit-text-size-adjust: 100%; }
+body { margin: 0; }
+header { text-align: center; padding: 28px 16px 8px; background: radial-gradient(ellipse at top, #24409c, var(--night) 72%); }
+header img { width: 190px; height: auto; }
+nav { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin: 10px 0 0; }
+nav a { color: var(--text); text-decoration: none; padding: 9px 20px; border: 1px solid var(--line); border-radius: 10px; }
+nav a[aria-current] { background: var(--gold); border-color: var(--gold); color: #2a1a00; font-weight: 700; }
+main { max-width: 760px; margin: 0 auto; padding: 14px 18px 56px; }
+h1 { font-size: 1.9rem; line-height: 1.25; margin: 22px 0 6px; }
+h2 { color: var(--gold); font-size: 1.25rem; margin: 34px 0 8px; }
+p, ul { margin: 8px 0; }
+ul { padding-left: 22px; }
+li { margin: 5px 0; }
+a { color: #8fc2ff; }
+a:focus-visible, summary:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 6px; }
+.soft { color: var(--soft); }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 18px 20px; margin: 18px 0; }
+.mail { display: inline-block; background: #2fae1c; color: #fff; font-weight: 700; text-decoration: none; border-radius: 12px; padding: 13px 24px; margin: 8px 0; overflow-wrap: anywhere; }
+details { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; margin: 10px 0; padding: 0 18px; }
+summary { cursor: pointer; font-weight: 650; padding: 13px 0; }
+details p { margin: 0 0 14px; color: var(--soft); }
+.table { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; min-width: 560px; font-size: .95rem; }
+th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+th { color: var(--gold); }
+footer { text-align: center; color: var(--soft); font-size: .92rem; padding: 0 16px 36px; }
